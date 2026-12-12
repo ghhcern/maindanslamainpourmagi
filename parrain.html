@@ -474,7 +474,7 @@
 
   <main class="container">
 
-    <!-- Section : 3 moyens de parrainer un enfant -->
+        <!-- Section : 3 moyens de parrainer un enfant -->
     <section id="parrainage" class="parrainage-section">
       <div class="section-header">
         <h2>3 moyens de parrainer un enfant</h2>
@@ -482,19 +482,20 @@
       </div>
 
       <div class="options-grid">
-        <!-- Option 1 -->
+        <!-- Option 1 : Redirection vers contact.html avec paramètres préremplis -->
         <article class="card">
           <div>
             <span class="card-tag">Option 1 • Prélèvement automatique</span>
             <h3>Autorisation de prélèvement SEPA</h3>
             <p>Mettez en place un parrainage mensuel automatique auprès de votre banque.</p>
-            <p>Demandez-nous le mandat de prélèvement SEPA par message, nous vous l'adresserons rapidement.</p>
+            <p>Cliquez ci-dessous pour nous demander votre formulaire de prélèvement SEPA prêt à être transmis à votre banque.</p>
           </div>
-          <a href="#contact" class="btn-card" onclick="preparerDemandeSepa()">Demander un formulaire SEPA</a>
+          <a href="contact.html?objet=Demande%20de%20formulaire%20de%20pr%C3%A9l%C3%A8vement%20SEPA&message=Oui%2C%20je%20souhaite%20parrainer%20un%20enfant%20de%20Magi%2C%20merci%20de%20m%27adresser%20un%20formulaire%20de%20pr%C3%A9l%C3%A8vement%20SEPA%20que%20je%20transmettrai%20%C3%A0%20ma%20banque" class="btn-card">
+            Demander un formulaire SEPA
+          </a>
         </article>
 
-
-        <!-- Option 2 -->
+        <!-- Option 2 : Virement bancaire -->
         <article class="card">
           <div>
             <span class="card-tag">Option 2 • Virement bancaire</span>
@@ -510,73 +511,22 @@
           <button type="button" class="btn-card" onclick="copierIban(this)">Copier l'IBAN</button>
         </article>
 
-        <!-- Option 3 -->
+        <!-- Option 3 : Nouvelle page HelloAsso -->
         <article class="card featured">
           <span class="badge">Immédiat</span>
           <div>
             <span class="card-tag">Option 3 • En ligne</span>
             <h3>Paiement par carte bancaire</h3>
-            <p>Réglez votre parrainage mensuel ou ponctuel par carte bancaire via notre formulaire sécurisé <strong>HelloAsso</strong> intégré juste ci-dessous.</p>
-            <p>Votre reçu fiscal est généré automatiquement dès validation.</p>
+            <p>Réglez votre parrainage mensuel ou ponctuel par carte bancaire via notre formulaire sécurisé sur <strong>HelloAsso</strong>.</p>
+            <p>Votre reçu fiscal est généré automatiquement dès validation de votre contribution.</p>
           </div>
-          <a href="#formulaire-helloasso" class="btn-card">Parrainer par carte bancaire</a>
+          <a href="https://www.helloasso.com/associations/main-dans-la-main-pour-magi-soutenir-l-education-batir-l-avenir/formulaires/2" target="_blank" rel="noopener noreferrer" class="btn-card">
+            Parrainer sur HelloAsso ↗
+          </a>
         </article>
       </div>
-
-      <!-- Intégration du widget HelloAsso -->
-      <div id="formulaire-helloasso" class="helloasso-container">
-        <div class="helloasso-header">
-          <h3>Formulaire de parrainage HelloAsso</h3>
-          <p>Paiement par carte bancaire ou mise en place du prélèvement SEPA 100 % sécurisé.</p>
-        </div>
-
-<iframe id="haWidgetLight" allowtransparency="true" allow="payment 'self' https://paymenthub.helloassopay.com https://helloasso.com" scrolling="auto" src="https://www.helloasso.com/associations/main-dans-la-main-pour-magi-soutenir-l-education-batir-l-avenir/formulaires/2/widget?view=form" style="width: clamp(300px, 100%, 26rem); margin: 0 auto; border: none;" onload="window.addEventListener('message', function(e) { const haWidgetElement = document.getElementById('haWidgetLight');
-  if (!haWidgetElement || e.source !== haWidgetElement.contentWindow || !e.data || !e.data.height) return; haWidgetElement.style.height = e.data.height + 'px';})"></iframe>
-      </div>
     </section>
 
-    <!-- Section Contact -->
-    <section id="contact" class="contact-wrapper">
-      <div class="contact-info">
-        <h2>Main dans la main pour Magi</h2>
-        <p class="subtitle">Association de soutien à l'éducation<br />France — Rwanda</p>
-
-        <div class="info-item">
-          <strong>Email</strong>
-          <a href="mailto:contact@maindanslamainpourmagi.org">contact@maindanslamainpourmagi.org</a>
-        </div>
-
-        <div class="info-item">
-          <strong>Localisation du projet</strong>
-          <span>Magi, Butare, Rwanda</span>
-        </div>
-      </div>
-
-      <form action="mailto:contact@maindanslamainpourmagi.org" method="post" enctype="text/plain">
-        <div class="form-group">
-          <label for="nom">Nom</label>
-          <input type="text" id="nom" name="Nom" required />
-        </div>
-
-        <div class="form-group">
-          <label for="email">Email</label>
-          <input type="email" id="email" name="Email" required />
-        </div>
-
-        <div class="form-group">
-          <label for="objet">Objet</label>
-          <input type="text" id="objet" name="Objet" value="Parrainage d'un enfant" required />
-        </div>
-
-        <div class="form-group">
-          <label for="message">Message</label>
-          <textarea id="message" name="Message" required></textarea>
-        </div>
-
-        <button type="submit" class="btn-submit">Envoyer le message →</button>
-        <p class="form-note">Votre message sera transmis directement à l'association. Vous pourrez répondre à l'expéditeur depuis votre messagerie.</p>
-      </form>
-    </section>
 
   </main>
 
