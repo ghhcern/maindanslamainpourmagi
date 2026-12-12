@@ -8,6 +8,56 @@
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="pages.css">
   <style>
+    /* Contraste du sous-titre dans la bannière */
+    .page-hero-content .lead.light {
+      color: #f1f5f9;
+      margin-top: 12px;
+      max-width: 650px;
+    }
+
+    /* Bloc explicatif du fonctionnement du parrainage */
+    .parrainage-details {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 32px;
+      margin-bottom: 56px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+    }
+
+    .parrainage-details h2 {
+      margin-bottom: 16px;
+    }
+
+    .parrainage-details > p {
+      margin-bottom: 24px;
+      line-height: 1.7;
+    }
+
+    .info-highlights {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .highlight-box {
+      background: #f8fafc;
+      border-left: 4px solid #d97706;
+      border-radius: 8px;
+      padding: 18px 20px;
+    }
+
+    .highlight-box h3 {
+      font-size: 1.05rem;
+      margin-bottom: 8px;
+    }
+
+    .highlight-box p {
+      font-size: 0.94rem;
+      margin-bottom: 0;
+      line-height: 1.55;
+    }
+
     /* Grille et cartes des 3 moyens de parrainer */
     .parrainage-intro {
       text-align: center;
@@ -77,7 +127,7 @@
       border: 1px solid #cbd5e1;
       border-radius: 8px;
       padding: 14px;
-      margin-bottom: 18px;
+      margin-bottom: 16px;
     }
 
     .bank-box p {
@@ -90,11 +140,29 @@
       margin-bottom: 0;
     }
 
+    .virement-note {
+      font-size: 0.9rem;
+      color: #334155;
+      line-height: 1.5;
+      margin-bottom: 18px;
+    }
+
+    .virement-note a {
+      text-decoration: underline;
+      font-weight: 600;
+    }
+
     .option-card .btn {
       width: 100%;
       text-align: center;
       display: inline-block;
       cursor: pointer;
+    }
+
+    @media (max-width: 600px) {
+      .parrainage-details {
+        padding: 22px 18px;
+      }
     }
   </style>
 </head>
@@ -106,7 +174,7 @@
       <nav class="nav" aria-label="Navigation principale">
         <a href="index.html">Accueil</a>
         <a href="association.html">Association</a>
-        <a href="https://escr74.com" target="_blank" rel="noopener noreferrer">ESCR</a>
+        <a href="https://www.escr74.com/ecole-magi-rwanda-1220" target="_blank" rel="noopener noreferrer">ESCR</a>
         <a href="nos-projets.html">Nos projets</a>
         <a href="nous-soutenir.html">Nous soutenir</a>
         <a href="actualites.html">Actualités</a>
@@ -118,7 +186,7 @@
 
   <main>
     <section class="page-hero">
-      <img src="images/children.jpg" alt="Enfants de l'école de Magi">
+      <img src="images/1_janvier.jpg" alt="Enfants de l'école de Magi">
       <div class="page-hero-overlay"></div>
       <div class="container page-hero-content">
         <p class="section-kicker light">Parrainer un enfant</p>
@@ -129,6 +197,39 @@
 
     <section class="section">
       <div class="container">
+
+        <!-- Texte explicatif sur le parrainage -->
+        <div class="parrainage-details">
+          <h2>Pourquoi et comment parrainer un enfant de Magi ?</h2>
+          <p class="lead">
+            Pour poursuivre leurs études dans un établissement offrant un enseignement de qualité, les enfants de Magi doivent se rendre en ville et être scolarisés en <strong>internat</strong>. Votre soutien rend cette scolarité possible.
+          </p>
+
+          <div class="info-highlights">
+            <div class="highlight-box">
+              <h3>💶 Le coût de la scolarité : ~70 € / mois</h3>
+              <p>
+                Les frais d'internat s'élèvent à environ <strong>50 € par mois</strong>, auxquels s'ajoutent <strong>20 € par mois</strong> pour les frais annexes (cantine et fournitures scolaires), soit un total d'environ <strong>70 € par mois par enfant</strong>.
+              </p>
+            </div>
+
+            <div class="highlight-box">
+              <h3>📅 Un engagement dans la durée</h3>
+              <p>
+                Afin d'assurer la stabilité du parcours de l'élève, il est important que les parrains s'engagent <strong>au moins pour un an</strong>, et idéalement sur les <strong>6 années</strong> de sa scolarité secondaire.
+              </p>
+            </div>
+
+            <div class="highlight-box">
+              <h3>🤝 Parrainage individuel ou pot commun</h3>
+              <p>
+                Vous pouvez parrainer un enfant spécifique ou contribuer librement à un <strong>pot commun</strong> pour parrainer à plusieurs. En parrainant un enfant, vous recevez l'adresse d'une <strong>page dédiée sur notre site</strong> pour suivre ses progrès.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section : 3 moyens de parrainer -->
         <div class="parrainage-intro">
           <h2>3 moyens de parrainer un enfant</h2>
           <p class="lead">Choisissez la modalité de règlement qui vous convient le mieux pour accompagner durablement la scolarité d'un enfant à Magi.</p>
@@ -160,6 +261,12 @@
                 <p><strong>IBAN :</strong> FR76 1027 8024 2000 0217 9870 179</p>
                 <p><strong>BIC :</strong> CMCIFR2A</p>
               </div>
+              <p class="virement-note">
+                <strong>Important :</strong> Merci de nous envoyer un message à 
+                <a href="mailto:contact@maindanslamainpourmagi.org">contact@maindanslamainpourmagi.org</a> 
+                (ou via notre <a href="contact.html?objet=Information%20sur%20mon%20virement%20bancaire&message=Bonjour%2C%0A%0AJe%20viens%20de%20mettre%20en%20place%20un%20virement%20vers%20le%20compte%20de%20l%27association.%20Voici%20les%20pr%C3%A9cisions%20%3A%0A-%20Type%20de%20virement%20%3A%20(ponctuel%20%2F%20permanent%20r%C3%A9gulier)%0A-%20Affectation%20%3A%20(parrainage%20d%27un%20enfant%20%2F%20pot%20commun%20%2F%20don)%0A%0ACordialement">formulaire de contact</a>) 
+                pour expliciter votre virement (don ponctuel, permanent, don régulier, parrainage individuel ou pot commun).
+              </p>
             </div>
             <button type="button" class="btn btn-blue" onclick="copierIban(this)">Copier l'IBAN</button>
           </article>
@@ -173,7 +280,7 @@
               <p>Réglez votre parrainage mensuel ou ponctuel par carte bancaire via notre formulaire sécurisé sur <strong>HelloAsso</strong>.</p>
               <p>Votre reçu fiscal est généré automatiquement dès validation de votre contribution.</p>
             </div>
-            <a class="btn btn-gold" href="https://helloasso.com" target="_blank" rel="noopener noreferrer">
+            <a class="btn btn-gold" href="https://www.helloasso.com/associations/main-dans-la-main-pour-magi-soutenir-l-education-batir-l-avenir/formulaires/2" target="_blank" rel="noopener noreferrer">
               Parrainer sur HelloAsso ↗
             </a>
           </article>
@@ -191,7 +298,7 @@
       <div>
         <h4>Liens rapides</h4>
         <a href="association.html">Association</a>
-        <a href="https://escr74.com" target="_blank" rel="noopener noreferrer">ESCR</a>
+        <a href="https://www.escr74.com/ecole-magi-rwanda-1220" target="_blank" rel="noopener noreferrer">ESCR</a>
         <a href="nos-projets.html">Nos projets</a>
         <a href="nous-soutenir.html">Nous soutenir</a>
         <a href="actualites.html">Actualités</a>
