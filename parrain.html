@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Parrainage — Main dans la main pour Magi</title>
+  <style>
+    :root {
+      --primary: #1b4332;
+      --primary-light: #2d6a4f;
+      --accent: #d97706;
+      --accent-hover: #b45309;
+      --bg-light: #f8fafc;
+      --text-main: #1e293b;
+      --text-muted: #475569;
+      --white: #ffffff;
+      --border: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      color: var(--text-main);
+      background-color: var(--bg-light);
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* Navigation */
+    header {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      padding: 16px 24px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .nav-container {
+      max-width: 1140px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .logo img {
+      height: 40px;
+      width: auto;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      font-weight: 500;
+      color: var(--text-main);
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: var(--primary-light);
+    }
+
+    .btn-soutenir {
+      background: var(--accent);
+      color: var(--white) !important;
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+
+    .btn-soutenir:hover {
+      background: var(--accent-hover);
+    }
+
+    /* Bannière Parrainage */
+    .hero {
+      background: linear-gradient(rgba(27, 67, 50, 0.8), rgba(27, 67, 50, 0.8)), url('images/children.jpg') center/cover no-repeat;
+      color: var(--white);
+      text-align: center;
+      padding: 72px 20px;
+    }
+
+    .hero span {
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      font-size: 0.85rem;
+      color: #fde68a;
+      font-weight: 600;
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+      margin: 12px 0;
+    }
+
+    .hero p {
+      max-width: 680px;
+      margin: 0 auto;
+      font-size: 1.15rem;
+      color: #e2e8f0;
+    }
+
+    .container {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 56px 20px;
+    }
+
+    /* Section 3 moyens de parrainer */
+    .parrainage-section {
+      margin-bottom: 64px;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 40px;
+    }
+
+    .section-header h2 {
+      font-size: 2rem;
+      color: var(--primary);
+      margin-bottom: 12px;
+    }
+
+    .section-header p {
+      color: var(--text-muted);
+    }
+
+    .options-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 28px;
+      align-items: stretch;
+    }
+
+    .card {
+      background: var(--white);
+      border-radius: 12px;
+      padding: 28px 24px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+      border: 2px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: var(--primary-light);
+    }
+
+    .card.featured {
+      border-color: var(--accent);
+      position: relative;
+    }
+
+    .badge {
+      position: absolute;
+      top: -13px;
+      right: 20px;
+      background: var(--accent);
+      color: var(--white);
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 20px;
+    }
+
+    .card-tag {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--primary-light);
+      margin-bottom: 8px;
+    }
+
+    .card h3 {
+      font-size: 1.35rem;
+      color: var(--primary);
+      margin-bottom: 12px;
+    }
+
+    .card p {
+      color: var(--text-muted);
+      margin-bottom: 18px;
+      font-size: 0.95rem;
+    }
+
+    /* Boîte RIB / IBAN */
+    .bank-box {
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 14px;
+      margin-bottom: 18px;
+    }
+
+    .bank-box p {
+      margin-bottom: 6px;
+      font-size: 0.84rem;
+      color: var(--text-main);
+      word-break: break-word;
+    }
+
+    .bank-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    .btn-card {
+      display: block;
+      width: 100%;
+      text-align: center;
+      background: var(--primary);
+      color: var(--white);
+      padding: 12px 18px;
+      border-radius: 8px;
+      font-weight: 600;
+      border: none;
+      font-size: 0.98rem;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    .btn-card:hover {
+      background: var(--primary-light);
+    }
+
+    .card.featured .btn-card {
+      background: var(--accent);
+    }
+
+    .card.featured .btn-card:hover {
+      background: var(--accent-hover);
+    }
+
+    /* Zone Widget HelloAsso */
+    .helloasso-container {
+      margin-top: 40px;
+      background: var(--white);
+      border-radius: 12px;
+      padding: 32px 24px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+      border: 1px solid var(--border);
+    }
+
+    .helloasso-header {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    .helloasso-header h3 {
+      color: var(--primary);
+      font-size: 1.5rem;
+      margin-bottom: 6px;
+    }
+
+    .helloasso-header p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    /* Section Contact */
+    .contact-wrapper {
+      display: grid;
+      grid-template-columns: 1fr 1.4fr;
+      gap: 40px;
+      background: var(--white);
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    }
+
+    @media (max-width: 768px) {
+      .contact-wrapper {
+        grid-template-columns: 1fr;
+        padding: 24px;
+      }
+    }
+
+    .contact-info h2 {
+      color: var(--primary);
+      margin-bottom: 8px;
+    }
+
+    .contact-info .subtitle {
+      color: var(--text-muted);
+      margin-bottom: 24px;
+    }
+
+    .info-item {
+      margin-bottom: 20px;
+    }
+
+    .info-item strong {
+      display: block;
+      color: var(--primary);
+      margin-bottom: 4px;
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    .form-group label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 6px;
+      font-size: 0.92rem;
+    }
+
+    .form-group input,
+    .form-group textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 1rem;
+    }
+
+    .form-group textarea {
+      min-height: 120px;
+      resize: vertical;
+    }
+
+    .btn-submit {
+      background: var(--primary);
+      color: var(--white);
+      border: none;
+      padding: 14px 24px;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    .btn-submit:hover {
+      background: var(--primary-light);
+    }
+
+    .form-note {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-top: 12px;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--primary);
+      color: #e2e8f0;
+      padding: 48px 20px 24px;
+      margin-top: 40px;
+    }
+
+    .footer-grid {
+      max-width: 1140px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 32px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    }
+
+    .footer-brand img {
+      height: 44px;
+      margin-bottom: 12px;
+    }
+
+    .footer-col h4 {
+      color: var(--white);
+      margin-bottom: 16px;
+    }
+
+    .footer-col ul {
+      list-style: none;
+    }
+
+    .footer-col ul li {
+      margin-bottom: 8px;
+    }
+
+    .newsletter-form {
+      display: flex;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .newsletter-form input {
+      padding: 10px;
+      border-radius: 6px;
+      border: none;
+      flex: 1;
+    }
+
+    .newsletter-form button {
+      background: var(--accent);
+      color: var(--white);
+      border: none;
+      padding: 10px 16px;
+      border-radius: 6px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .copyright {
+      text-align: center;
+      font-size: 0.85rem;
+      margin-top: 24px;
+      color: #cbd5e1;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- En-tête -->
+  <header>
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <img src="images/logo-magi.png" alt="Logo Main dans la main pour Magi" />
+        <span>Main dans la main pour Magi</span>
+      </a>
+      <nav>
+        <ul>
+          <li><a href="#">Accueil</a></li>
+          <li><a href="#">Association</a></li>
+          <li><a href="#">ESCR</a></li>
+          <li><a href="#">Nos projets</a></li>
+          <li><a href="#">Nous soutenir</a></li>
+          <li><a href="#">Actualités</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#parrainage" class="btn-soutenir">♥ Soutenir</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Bannière -->
+  <section class="hero">
+    <span>Parrainer un enfant</span>
+    <h1>Offrons un avenir à un enfant.</h1>
+    <p>Vous souhaitez parrainer un enfant de Magi et lui offrir un avenir durable.</p>
+  </section>
+
+  <main class="container">
+
+    <!-- Section : 3 moyens de parrainer un enfant -->
+    <section id="parrainage" class="parrainage-section">
+      <div class="section-header">
+        <h2>3 moyens de parrainer un enfant</h2>
+        <p>Choisissez la modalité de règlement qui vous convient le mieux pour accompagner durablement la scolarité d'un enfant à Magi.</p>
+      </div>
+
+      <div class="options-grid">
+        <!-- Option 1 -->
+        <article class="card">
+          <div>
+            <span class="card-tag">Option 1 • Prélèvement automatique</span>
+            <h3>Autorisation de prélèvement SEPA</h3>
+            <p>Mettez en place un parrainage mensuel automatique auprès de votre banque.</p>
+            <p>Demandez-nous le mandat de prélèvement SEPA par message, nous vous l'adresserons rapidement.</p>
+          </div>
+          <a href="#contact" class="btn-card" onclick="preparerDemandeSepa()">Demander un formulaire SEPA</a>
+        </article>
+
+
+        <!-- Option 2 -->
+        <article class="card">
+          <div>
+            <span class="card-tag">Option 2 • Virement bancaire</span>
+            <h3>Virement au compte de l'association</h3>
+            <p>Programmez un virement permanent ou ponctuel directement depuis votre banque :</p>
+            <div class="bank-box">
+              <p><strong>Titulaire :</strong><br />COMPTE COURANT ASSOCIATION MAIN DANS LA MAIN POUR MAGI</p>
+              <p><strong>RIB :</strong> 10278 02420 00021798701 79</p>
+              <p><strong>IBAN :</strong> FR76 1027 8024 2000 0217 9870 179</p>
+              <p><strong>BIC :</strong> CMCIFR2A</p>
+            </div>
+          </div>
+          <button type="button" class="btn-card" onclick="copierIban(this)">Copier l'IBAN</button>
+        </article>
+
+        <!-- Option 3 -->
+        <article class="card featured">
+          <span class="badge">Immédiat</span>
+          <div>
+            <span class="card-tag">Option 3 • En ligne</span>
+            <h3>Paiement par carte bancaire</h3>
+            <p>Réglez votre parrainage mensuel ou ponctuel par carte bancaire via notre formulaire sécurisé <strong>HelloAsso</strong> intégré juste ci-dessous.</p>
+            <p>Votre reçu fiscal est généré automatiquement dès validation.</p>
+          </div>
+          <a href="#formulaire-helloasso" class="btn-card">Parrainer par carte bancaire</a>
+        </article>
+      </div>
+
+      <!-- Intégration du widget HelloAsso -->
+      <div id="formulaire-helloasso" class="helloasso-container">
+        <div class="helloasso-header">
+          <h3>Formulaire de parrainage HelloAsso</h3>
+          <p>Paiement par carte bancaire ou mise en place du prélèvement SEPA 100 % sécurisé.</p>
+        </div>
+
+<iframe id="haWidgetLight" allowtransparency="true" allow="payment 'self' https://paymenthub.helloassopay.com https://helloasso.com" scrolling="auto" src="https://www.helloasso.com/associations/main-dans-la-main-pour-magi-soutenir-l-education-batir-l-avenir/formulaires/2/widget?view=form" style="width: clamp(300px, 100%, 26rem); margin: 0 auto; border: none;" onload="window.addEventListener('message', function(e) { const haWidgetElement = document.getElementById('haWidgetLight');
+  if (!haWidgetElement || e.source !== haWidgetElement.contentWindow || !e.data || !e.data.height) return; haWidgetElement.style.height = e.data.height + 'px';})"></iframe>
+      </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact" class="contact-wrapper">
+      <div class="contact-info">
+        <h2>Main dans la main pour Magi</h2>
+        <p class="subtitle">Association de soutien à l'éducation<br />France — Rwanda</p>
+
+        <div class="info-item">
+          <strong>Email</strong>
+          <a href="mailto:contact@maindanslamainpourmagi.org">contact@maindanslamainpourmagi.org</a>
+        </div>
+
+        <div class="info-item">
+          <strong>Localisation du projet</strong>
+          <span>Magi, Butare, Rwanda</span>
+        </div>
+      </div>
+
+      <form action="mailto:contact@maindanslamainpourmagi.org" method="post" enctype="text/plain">
+        <div class="form-group">
+          <label for="nom">Nom</label>
+          <input type="text" id="nom" name="Nom" required />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="Email" required />
+        </div>
+
+        <div class="form-group">
+          <label for="objet">Objet</label>
+          <input type="text" id="objet" name="Objet" value="Parrainage d'un enfant" required />
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="Message" required></textarea>
+        </div>
+
+        <button type="submit" class="btn-submit">Envoyer le message →</button>
+        <p class="form-note">Votre message sera transmis directement à l'association. Vous pourrez répondre à l'expéditeur depuis votre messagerie.</p>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- Pied de page -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="images/logo-magi.png" alt="Main dans la main pour Magi" />
+        <p>Grandir • Apprendre • Espérer</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Liens rapides</h4>
+        <ul>
+          <li><a href="#">Association</a></li>
+          <li><a href="#">ESCR</a></li>
+          <li><a href="#">Nos projets</a></li>
+          <li><a href="#parrainage">Nous soutenir</a></li>
+          <li><a href="#">Actualités</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Nous contacter</h4>
+        <ul>
+          <li>✉ contact@maindanslamainpourmagi.org</li>
+          <li>📍 Magi, Butare<br />Rwanda</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Restons en contact</h4>
+        <p>Inscrivez-vous à notre newsletter pour suivre les nouvelles du projet.</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Votre email" required />
+          <button type="submit">S'inscrire</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="copyright">
+      © 2026 Main dans la main pour Magi — Tous droits réservés
+    </div>
+  </footer>
+
+  <script>
+    function copierIban(bouton) {
+      const iban = "FR7610278024200002179870179";
+      navigator.clipboard.writeText(iban).then(() => {
+        const texteInitial = bouton.textContent;
+        bouton.textContent = "✓ IBAN copié !";
+        setTimeout(() => {
+          bouton.textContent = texteInitial;
+        }, 2500);
+      });
+    }
+  </script>
+
+</body>
+</html>
+
