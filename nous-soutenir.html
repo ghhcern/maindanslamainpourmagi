@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,144 +8,167 @@
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="pages.css">
 </head>
+
 <body>
-<header class="site-header">
-  <div class="container nav-wrap">
-    <a class="brand" href="index.html">
-      <img src="images/logo-magi.png" alt="Logo Main dans la main pour Magi">
-    </a>
-    <button class="menu-toggle" aria-label="Menu" onclick="document.querySelector('.nav').classList.toggle('open')">☰</button>
-    <nav class="nav">
-      <a href="index.html">Accueil</a>
-      <a href="association.html">Association</a>
-      <a href="lecole.html">L'école (ESCR)</a>
-      <a href="nos-projets.html">Nos projets</a>
-      <a class="active" href="nous-soutenir.html">Nous soutenir</a>
-      <a href="actualites.html">Actualités</a>
-      <a href="contact.html">Contact</a>
-      <a class="btn btn-gold nav-donate" href="parrain.html">♥ Soutenir</a>
-    </nav>
-  </div>
-</header>
-
-<section class="page-hero">
-  <img src="images/children2.jpg" alt="Enfants de l'école de Magi">
-  <div class="page-hero-overlay"></div>
-  <div class="page-hero-content">
-    <p class="eyebrow">Votre soutien compte</p>
-    <h1>Ensemble, donnons aux enfants les moyens de grandir.</h1>
-    <div class="gold-line"></div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="container narrow">
-    <p class="lead">Chaque contribution, quelle que soit sa forme, peut participer à améliorer le quotidien des enfants et à faire avancer un projet concret.</p>
-    
-    <h2>Faire un don à l'association</h2>
-<p>Grâce à HelloAsso, vous pouvez soutenir les projets de Main dans la main pour Magi en toute simplicité.</p>
-    <p style="margin-top: 24px; margin-bottom: 45px;">
-      <a class="btn btn-gold" id="openHaOverlay">Faire un don</a>
-      <div id="haWidgetModal" style="position: fixed; inset: 0; display: none; align-items: center; justify-content: center; backdrop-filter: blur(15px) brightness(0.5); z-index: 2147483647;">
-    <button id="closeHaWidgetBtn" style="position: absolute; top: .5rem; right: 1.5rem; z-index: 2147483648; background: #EFEFF4; border: none; border-radius: 50%; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
-      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
-    </button>
-    <div class="modal-content" style="position: relative; width: 100%; max-width: 950px; height: 100%; overflow: hidden;">
-      <iframe
-        id="haWidget"
-        allow="payment 'self' https://paymenthub.helloassopay.com https://helloasso.com"
-        src="https://www.helloasso.com/associations/main-dans-la-main-pour-magi-soutenir-l-education-batir-l-avenir/formulaires/1/widget?view=overlay"
-        style="width: 100%; height: 100%; border: none; border-radius: 8px;"
-      ></iframe>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <img src="images/logo-magi.png" alt="Logo Main dans la main pour Magi">
+      </a>
+      <button class="menu-toggle" aria-label="Menu"
+        onclick="document.querySelector('.nav').classList.toggle('open')">☰</button>
+      <nav class="nav">
+        <a href="index.html">Accueil</a>
+        <a href="association.html">Association</a>
+        <a href="https://www.escr74.com/ecole-magi-rwanda-1220" target="_blank" rel="noopener noreferrer">ESCR</a>
+        <a href="nos-projets.html">Nos projets</a>
+        <a class="active" href="nous-soutenir.html">Nous soutenir</a>
+        <a href="actualites.html">Actualités</a>
+        <a href="contact.html">Contact</a>
+        <a class="btn btn-gold nav-donate" href="parrain.html">♥ Soutenir</a>
+      </nav>
     </div>
-  </div>
-    </p>
+  </header>
 
-    <div style="background:#fff; border-radius:10px; padding:35px; box-shadow:0 5px 20px rgba(0,0,0,0.05); border-top:4px solid var(--green); margin-top:20px;">
-      <div style="display:flex; align-items:center; gap:16px; margin-bottom:16px;">
-        <div class="big-icon green" style="margin:0; flex-shrink:0;">💳</div>
-        <div>
-          <p class="news-meta" style="margin:0 0 4px;">Virement bancaire</p>
-          <h2 style="margin:0; font-size:24px;">Virement au compte de l'association</h2>
+  <section class="page-hero">
+    <img src="images/children2.jpg" alt="Enfants de l'école de Magi">
+    <div class="page-hero-overlay"></div>
+    <div class="page-hero-content">
+      <p class="eyebrow">Votre soutien compte</p>
+      <h1>Ensemble, donnons aux enfants les moyens de grandir.</h1>
+      <div class="gold-line"></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container narrow">
+      <p class="lead">Chaque contribution, quelle que soit sa forme, peut participer à améliorer le quotidien des
+        enfants et à faire avancer un projet concret.</p>
+
+      <h2>Faire un don à l'association</h2>
+      <p>Grâce à HelloAsso, vous pouvez soutenir les projets de Main dans la main pour Magi en toute simplicité.</p>
+      <p style="margin-top: 24px; margin-bottom: 45px;">
+        <a class="btn btn-gold" id="openHaOverlay">Faire un don</a>
+      <div id="haWidgetModal"
+        style="position: fixed; inset: 0; display: none; align-items: center; justify-content: center; backdrop-filter: blur(15px) brightness(0.5); z-index: 2147483647;">
+        <button id="closeHaWidgetBtn"
+          style="position: absolute; top: .5rem; right: 1.5rem; z-index: 2147483648; background: #EFEFF4; border: none; border-radius: 50%; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+        <div class="modal-content"
+          style="position: relative; width: 100%; max-width: 950px; height: 100%; overflow: hidden;">
+          <iframe id="haWidget" allow="payment 'self' https://paymenthub.helloassopay.com https://helloasso.com"
+            src="https://www.helloasso.com/associations/main-dans-la-main-pour-magi-soutenir-l-education-batir-l-avenir/formulaires/1/widget?view=overlay"
+            style="width: 100%; height: 100%; border: none; border-radius: 8px;"></iframe>
         </div>
       </div>
-      <p>Si vous ne voulez pas passer par Hello Asso vous pouvez faire un virement directement depuis votre banque :</p>
-      <div style="background:var(--cream); border:1px solid #e2e7ea; border-radius:8px; padding:18px 22px; margin:18px 0; font-size:15px; line-height:1.8;">
-        <p style="margin:0;"><strong>Titulaire :</strong> COMPTE COURANT ASSOCIATION MAIN DANS LA MAIN POUR MAGI</p>
-        <p style="margin:0;"><strong>RIB :</strong> 10278 02420 00021798701 79</p>
-        <p style="margin:0;"><strong>IBAN :</strong> <span id="iban-text" style="font-family:monospace; font-weight:700; color:var(--blue);">FR76 1027 8024 2000 0217 9870 179</span></p>
-        <p style="margin:0;"><strong>BIC :</strong> CMCIFR2A</p>
-      </div>
-      <div style="display:flex; align-items:center; gap:14px; flex-wrap:wrap; margin-top:16px;">
-        <button type="button" class="btn btn-green" onclick="navigator.clipboard.writeText('FR7610278024200002179870179'); this.textContent='✓ IBAN copié !'; setTimeout(() => this.textContent='Copier l\'IBAN', 2500);">Copier l'IBAN</button>
-        <span style="font-size:13px; font-weight:700; color:var(--green);">⚡ Immédiat</span>
-      </div>
-    </div>
+      </p>
 
-    <div class="notice" style="margin-top: 28px;">
-      <strong>Important :</strong> Merci de nous envoyer un message à <a href="contact.html?objet=Information%20sur%20mon%20virement%20bancaire&message=Bonjour%2C%0A%0AJe%20viens%20de%20mettre%20en%20place%20un%20virement%20vers%20le%20compte%20de%20l%27association.%20Voici%20les%20pr%C3%A9cisions%20%3A%0A-%20Type%20de%20virement%20%3A%20(ponctuel%20%2F%20permanent%20r%C3%A9gulier)%0A-%20Affectation%20%3A%20(parrainage%20d%27un%20enfant%20%2F%20pot%20commun%20%2F%20don)%0A%0ACordialement">contact@maindanslamainpourmagi.org</a>)  (ou via notre <a href="contact.html" style="color:inherit; font-weight:700;">formulaire de contact</a>) pour expliciter votre virement (don ponctuel, permanent, ou destiné à une action spécifique).
-    </div>
-  </div>
-</section>
+      <div
+        style="background:#fff; border-radius:10px; padding:35px; box-shadow:0 5px 20px rgba(0,0,0,0.05); border-top:4px solid var(--green); margin-top:20px;">
+        <div style="display:flex; align-items:center; gap:16px; margin-bottom:16px;">
+          <div class="big-icon green" style="margin:0; flex-shrink:0;">💳</div>
+          <div>
+            <p class="news-meta" style="margin:0 0 4px;">Virement bancaire</p>
+            <h2 style="margin:0; font-size:24px;">Virement au compte de l'association</h2>
+          </div>
+        </div>
+        <p>Si vous ne voulez pas passer par Hello Asso vous pouvez faire un virement directement depuis votre banque :
+        </p>
+        <div
+          style="background:var(--cream); border:1px solid #e2e7ea; border-radius:8px; padding:18px 22px; margin:18px 0; font-size:15px; line-height:1.8;">
+          <p style="margin:0;"><strong>Titulaire :</strong> COMPTE COURANT ASSOCIATION MAIN DANS LA MAIN POUR MAGI</p>
+          <p style="margin:0;"><strong>RIB :</strong> 10278 02420 00021798701 79</p>
+          <p style="margin:0;"><strong>IBAN :</strong> <span id="iban-text"
+              style="font-family:monospace; font-weight:700; color:var(--blue);">FR76 1027 8024 2000 0217 9870
+              179</span></p>
+          <p style="margin:0;"><strong>BIC :</strong> CMCIFR2A</p>
+        </div>
+        <div style="display:flex; align-items:center; gap:14px; flex-wrap:wrap; margin-top:16px;">
+          <button type="button" class="btn btn-green"
+            onclick="navigator.clipboard.writeText('FR7610278024200002179870179'); this.textContent='✓ IBAN copié !'; setTimeout(() => this.textContent='Copier l\'IBAN', 2500);">Copier
+            l'IBAN</button>
+          <span style="font-size:13px; font-weight:700; color:var(--green);">⚡ Immédiat</span>
+        </div>
+      </div>
 
-<footer class="footer">
-  <div class="container footer-grid">
-    <div>
-      <img class="footer-logo" src="images/logo-magi.png" alt="Main dans la main pour Magi">
-      <p>Grandir • Apprendre • Espérer</p>
+      <div class="notice" style="margin-top: 28px;">
+        <strong>Important :</strong> Merci de nous envoyer un message à <a
+          href="contact.html?objet=Information%20sur%20mon%20virement%20bancaire&message=Bonjour%2C%0A%0AJe%20viens%20de%20mettre%20en%20place%20un%20virement%20vers%20le%20compte%20de%20l%27association.%20Voici%20les%20pr%C3%A9cisions%20%3A%0A-%20Type%20de%20virement%20%3A%20(ponctuel%20%2F%20permanent%20r%C3%A9gulier)%0A-%20Affectation%20%3A%20(parrainage%20d%27un%20enfant%20%2F%20pot%20commun%20%2F%20don)%0A%0ACordialement">contact@maindanslamainpourmagi.org</a>)
+        (ou via notre <a href="contact.html" style="color:inherit; font-weight:700;">formulaire de contact</a>) pour
+        expliciter votre virement (don ponctuel, permanent, ou destiné à une action spécifique).
+      </div>
     </div>
-    <div>
-      <h4>Liens rapides</h4>
-      <a href="association.html">Association</a>
-      <a href="lecole.html">L'école (ESCR)</a>
-      <a href="nos-projets.html">Nos projets</a>
-      <a href="nous-soutenir.html">Nous soutenir</a>
-      <a href="actualites.html">Actualités</a>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <img class="footer-logo" src="images/logo-magi.png" alt="Main dans la main pour Magi">
+        <p>Grandir • Apprendre • Espérer</p>
+      </div>
+      <div>
+        <h4>Liens rapides</h4>
+        <a href="association.html">Association</a>
+        <a href="https://www.escr74.com/ecole-magi-rwanda-1220" target="_blank" rel="noopener noreferrer">ESCR</a>
+        <a href="nos-projets.html">Nos projets</a>
+        <a href="nous-soutenir.html">Nous soutenir</a>
+        <a href="actualites.html">Actualités</a>
+      </div>
+      <div>
+        <h4>Nous contacter</h4>
+        <p>✉ contact@maindanslamainpourmagi.org</p>
+        <p>📍 Magi, Butare<br>Rwanda</p>
+      </div>
+      <div>
+        <h4>Restons en contact</h4>
+        <p>Inscrivez-vous à notre newsletter pour suivre les nouvelles du projet.</p>
+        <form action="https://formsubmit.co/contact@maindanslamainpourmagi.org" method="POST">
+          <input type="hidden" name="_subject" value="Nouvelle inscription à la newsletter — Magi">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_next" value="https://maindanslamainpourmagi.org">
+          <input type="email" name="email" placeholder="Votre email" required>
+          <button class="btn btn-blue" type="submit">S'inscrire</button>
+        </form>
+      </div>
     </div>
-    <div>
-      <h4>Nous contacter</h4>
-      <p>✉ contact@maindanslamainpourmagi.org</p>
-      <p>📍 Magi, Butare<br>Rwanda</p>
-    </div>
-    <div>
-      <h4>Restons en contact</h4>
-      <p>Inscrivez-vous à notre newsletter pour suivre les nouvelles du projet.</p>
-      <form onsubmit="event.preventDefault(); alert('Merci pour votre inscription !');">
-        <input type="email" placeholder="Votre email" required>
-        <button class="btn btn-blue" type="submit">S'inscrire</button>
-      </form>
-    </div>
-  </div>
-  <div class="copyright">© 2026 Main dans la main pour Magi — Tous droits réservés</div>
-</footer>
+          <div class="copyright">
+        © 2026 Main dans la main pour Magi —
+        <a href="MENTIONSLGALES.html">Mentions légales</a> Tous droits réservésdiv>
+  </footer>
 </body>
 <script>document.addEventListener('DOMContentLoaded', () => {
-      const openBtn = document.getElementById('openHaOverlay');
-      const modal = document.getElementById('haWidgetModal');
-      const closeBtn = document.getElementById('closeHaWidgetBtn');
-      const body = document.body;
+    const openBtn = document.getElementById('openHaOverlay');
+    const modal = document.getElementById('haWidgetModal');
+    const closeBtn = document.getElementById('closeHaWidgetBtn');
+    const body = document.body;
 
-      closeBtn.innerHTML = `<svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+    closeBtn.innerHTML = `<svg width="24" height="24" viewBox="0 0 24 24" fill="none">
           <line x1="6" y1="6" x2="18" y2="18" stroke="#333" stroke-width="2" stroke-linecap="round" />
           <line x1="18" y1="6" x2="6" y2="18" stroke="#333" stroke-width="2" stroke-linecap="round" />
         </svg>`;
 
-      openBtn.addEventListener('click', () => {
-        modal.classList.add('open');
-        modal.style.display = 'flex';
-        body.style.overflow = 'hidden';
-        body.style.overscrollBehaviorY = 'none';
-      });
+    openBtn.addEventListener('click', () => {
+      modal.classList.add('open');
+      modal.style.display = 'flex';
+      body.style.overflow = 'hidden';
+      body.style.overscrollBehaviorY = 'none';
+    });
 
-      closeBtn.addEventListener('click', () => {
-        modal.classList.remove('open');
-        modal.style.display = 'none';
-        body.style.overflow = '';
-        body.style.overscrollBehaviorY = '';
-      });
+    closeBtn.addEventListener('click', () => {
+      modal.classList.remove('open');
+      modal.style.display = 'none';
+      body.style.overflow = '';
+      body.style.overscrollBehaviorY = '';
+    });
 
-      closeBtn.addEventListener('mouseenter', () => closeBtn.style.background = '#E0E0E8');
-      closeBtn.addEventListener('mouseleave', () => closeBtn.style.background = '#EFEFF4');
-    })
-  </script>
+    closeBtn.addEventListener('mouseenter', () => closeBtn.style.background = '#E0E0E8');
+    closeBtn.addEventListener('mouseleave', () => closeBtn.style.background = '#EFEFF4');
+  })
+</script>
+
 </html>
