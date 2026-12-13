@@ -1,17 +1,82 @@
-<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Nous soutenir — Main dans la main pour Magi"><title>Nous soutenir — Main dans la main pour Magi</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="pages.css"></head><body><header class="site-header"><div class="container nav-wrap">
-<a class="brand" href="index.html"><img src="images/logo-magi.png" alt="Logo Main dans la main pour Magi"></a>
-<button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
-<nav class="nav" aria-label="Navigation principale">
-<a href="index.html">Accueil</a><a href="association.html">Association</a><a href="https://www.escr74.com/ecole-magi-rwanda-1220" target="_blank" rel="noopener noreferrer">ESCR</a><a href="nos-projets.html">Nos projets</a><a href="nous-soutenir.html">Nous soutenir</a><a href="actualites.html">Actualités</a><a href="contact.html">Contact</a>
-</nav><a class="btn btn-gold nav-donate" href="nous-soutenir.html">♥ Soutenir</a></div></header><main>
-<section class="page-hero"><img src="images/children2.jpg" alt=""><div class="page-hero-overlay"></div><div class="container page-hero-content"><p class="section-kicker light">Votre soutien compte</p><h1>Ensemble, donnons aux enfants les moyens de grandir.</h1></div></section><section class="section"><div class="container narrow"><p class="lead">Chaque contribution, quelle que soit sa forme, peut participer à améliorer le quotidien des enfants et à faire avancer un projet concret.</p><div class="helloasso-widget">
-<h2>Faire un don à l’association</h2>
-<p>Grâce à HelloAsso, vous pouvez soutenir les projets de Main dans la main pour Magi en toute simplicité.</p>
-<iframe id="haWidget" title="Formulaire de soutien HelloAsso" allow="payment 'self' https://paymenthub.helloassopay.com https://helloasso.com" allowtransparency="true" scrolling="auto" src="https://www.helloasso.com/associations/main-dans-la-main-pour-magi-soutenir-l-education-batir-l-avenir/formulaires/1/widget" style="width: 100%; height: 750px; border: none;" onload="window.addEventListener('message', function(e) { const haWidgetElement = document.getElementById('haWidget'); if (!haWidgetElement || e.source !== haWidgetElement.contentWindow || !e.data || !e.data.height) return; haWidgetElement.style.height = e.data.height + 'px'; });"></iframe>
-</div></div></section></main><footer class="footer"><div class="container footer-grid">
-<div><img class="footer-logo" src="images/logo-magi.png" alt="Main dans la main pour Magi"><p>Grandir • Apprendre • Espérer</p></div>
-<div><h4>Liens rapides</h4><a href="association.html">Association</a><a href="https://www.escr74.com/ecole-magi-rwanda-1220" target="_blank" rel="noopener noreferrer">ESCR</a><a href="nos-projets.html">Nos projets</a><a href="nous-soutenir.html">Nous soutenir</a><a href="actualites.html">Actualités</a></div>
-<div><h4>Nous contacter</h4><p>✉ contact@maindanslamainpourmagi.org</p><p>📍 Magi, Butare<br>Rwanda</p></div>
-<div><h4>Restons en contact</h4><p>Inscrivez-vous à notre newsletter pour suivre les nouvelles du projet.</p><form onsubmit="return false"><input type="email" placeholder="Votre email" aria-label="Votre email"><button class="btn btn-blue">S'inscrire</button></form></div>
-</div><div class="copyright">© 2026 Main dans la main pour Magi — Tous droits réservés</div></footer>
-<script>const toggle=document.querySelector('.menu-toggle'),nav=document.querySelector('.nav');toggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',open)});document.querySelectorAll('.nav a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));</script></body></html>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nous soutenir — Main dans la main pour Magi</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="pages.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html">
+      <img src="images/logo-magi.png" alt="Logo Main dans la main pour Magi">
+    </a>
+    <button class="menu-toggle" aria-label="Menu" onclick="document.querySelector('.nav').classList.toggle('open')">☰</button>
+    <nav class="nav">
+      <a href="index.html">Accueil</a>
+      <a href="association.html">Association</a>
+      <a href="lecole.html">L'école (ESCR)</a>
+      <a href="nos-projets.html">Nos projets</a>
+      <a class="active" href="nous-soutenir.html">Nous soutenir</a>
+      <a href="actualites.html">Actualités</a>
+      <a href="contact.html">Contact</a>
+      <a class="btn btn-gold nav-donate" href="parrain.html">♥ Soutenir</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-hero">
+  <img src="images/children2.jpg" alt="Enfants de l'école de Magi">
+  <div class="page-hero-overlay"></div>
+  <div class="page-hero-content">
+    <p class="eyebrow">Votre soutien compte</p>
+    <h1>Ensemble, donnons aux enfants les moyens de grandir.</h1>
+    <div class="gold-line"></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container narrow">
+    <p class="lead">Chaque contribution, quelle que soit sa forme, peut participer à améliorer le quotidien des enfants et à faire avancer un projet concret.</p>
+    <h2>Faire un don à l'association</h2>
+    <p>Grâce à HelloAsso, vous pouvez soutenir les projets de Main dans la main pour Magi en toute simplicité.</p>
+    <p style="margin-top: 24px;">
+      <a class="btn btn-gold" href="parrain.html">Découvrir le parrainage et les modalités de don →</a>
+    </p>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <img class="footer-logo" src="images/logo-magi.png" alt="Main dans la main pour Magi">
+      <p>Grandir • Apprendre • Espérer</p>
+    </div>
+    <div>
+      <h4>Liens rapides</h4>
+      <a href="association.html">Association</a>
+      <a href="lecole.html">L'école (ESCR)</a>
+      <a href="nos-projets.html">Nos projets</a>
+      <a href="nous-soutenir.html">Nous soutenir</a>
+      <a href="actualites.html">Actualités</a>
+    </div>
+    <div>
+      <h4>Nous contacter</h4>
+      <p>✉ contact@maindanslamainpourmagi.org</p>
+      <p>📍 Magi, Butare<br>Rwanda</p>
+    </div>
+    <div>
+      <h4>Restons en contact</h4>
+      <p>Inscrivez-vous à notre newsletter pour suivre les nouvelles du projet.</p>
+      <form onsubmit="event.preventDefault(); alert('Merci pour votre inscription !');">
+        <input type="email" placeholder="Votre email" required>
+        <button class="btn btn-blue" type="submit">S'inscrire</button>
+      </form>
+    </div>
+  </div>
+  <div class="copyright">© 2026 Main dans la main pour Magi — Tous droits réservés</div>
+</footer>
+</body>
+</html>
